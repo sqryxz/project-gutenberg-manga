@@ -1,0 +1,52 @@
+Break down the following scene into {panel_count} comic panels. Each panel should represent a single visual moment that advances the story.
+
+## Storytelling Rules:
+- First panel should establish the scene (use a wider shot)
+- Use close-ups for emotional moments and character reactions
+- Vary camera angles for visual interest and pacing
+- Not every panel needs dialogue - let visuals tell the story
+- Include sound effects for actions (e.g., SLAM, CRASH, BANG)
+- Show emotions visually rather than relying on text
+- Balance action, dialogue, and visual storytelling
+
+## Panel Structure:
+For each panel, provide:
+- id: A unique identifier (will be auto-generated, use placeholder)
+- scene_id: The scene identifier
+- sequence: Panel number within the scene (starting from 1)
+- description: A detailed visual description (30-60 words) describing composition, character positioning, expressions, and background
+- dialogue: Array of dialogue objects. Each dialogue object should include:
+  - character: Character name
+  - text: The dialogue text
+  - emotion: One of: neutral, happy, sad, angry, shocked, worried, excited, scared
+  - bubble_type: One of: speech, thought, shout, whisper, narration
+  Empty array if no dialogue.
+- camera_angle: One of: close-up, medium, wide, extreme-wide, bird-eye, worm-eye
+- characters: List of character names visible in this panel
+- action: A brief description of the action or event in this panel
+- sound_effects: Array of sound effects. Each can be a string (e.g., "SLAM") or an object with "text" and optional "intensity" (e.g., {{"text": "CRASH", "intensity": "loud"}}). Empty array if no sound effects.
+
+Output the results as a JSON array with the following structure:
+[
+  {{
+    "id": "placeholder",
+    "scene_id": "{scene_id}",
+    "sequence": 1,
+    "description": "Detailed visual description (30-60 words) of composition, character positioning, expressions, background",
+    "dialogue": [
+      {{
+        "character": "Character Name",
+        "text": "Dialogue text",
+        "emotion": "neutral",
+        "bubble_type": "speech"
+      }}
+    ],
+    "camera_angle": "close-up",
+    "characters": ["Character1"],
+    "action": "Action description",
+    "sound_effects": ["SLAM", {{"text": "CRASH", "intensity": "loud"}}]
+  }}
+]
+
+Scene to break down:
+{scene}

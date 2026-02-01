@@ -1,0 +1,16 @@
+Extract all significant characters from the following text. For each character, provide:
+- name: The character's full name
+- description: A brief description of their role and personality
+- visual_description: A detailed description of their physical appearance, including hair color, eye color, build, clothing style, and any distinctive features
+
+Output the results as a JSON array with the following structure:
+[
+  {{
+    "name": "Character Name",
+    "description": "Character description",
+    "visual_description": "Detailed physical description"
+  }}
+]
+
+Text to analyze:
+{text}

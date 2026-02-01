@@ -1,0 +1,19 @@
+# Environment and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# IDE and tools
+.pytest_cache/
+*.log
+
+# Optional: generated output (uncomment if you don't want to track generated pages)
+# output/

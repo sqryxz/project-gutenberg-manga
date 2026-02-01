@@ -1,0 +1,7 @@
+openai
+pillow
+pydantic
+python-dotenv
+click
+httpx
+pytest

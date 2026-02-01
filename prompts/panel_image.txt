@@ -1,0 +1,18 @@
+Create a detailed image generation prompt for a comic panel based on the following description.
+
+The prompt should include:
+- The panel's visual description
+- Character visual descriptions for all characters present
+- Camera angle and composition details
+- The art style specified
+- Any action or mood elements
+
+Panel description:
+{panel_description}
+
+Characters present:
+{characters}
+
+Art style: {style}
+
+Generate a comprehensive image prompt that will produce a high-quality comic panel image.

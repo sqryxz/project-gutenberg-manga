@@ -1,0 +1,31 @@
+Break down the following chapter into discrete scenes. Each scene should represent a distinct moment, location change, or narrative unit.
+
+For each scene, provide:
+- id: A unique identifier (will be auto-generated, use placeholder)
+- chapter_id: The chapter identifier
+- sequence: Scene number within the chapter (starting from 1)
+- summary: A brief summary of what happens in this scene
+- location: Where the scene takes place
+- characters_present: List of character names who appear in this scene
+- mood: The emotional tone or atmosphere (e.g., "tense", "calm", "mysterious", "joyful")
+- source_text: The actual text excerpt from the chapter that this scene represents
+
+Output the results as a JSON array with the following structure:
+[
+  {{
+    "id": "placeholder",
+    "chapter_id": "{chapter_id}",
+    "sequence": 1,
+    "summary": "Scene summary",
+    "location": "Scene location",
+    "characters_present": ["Character1", "Character2"],
+    "mood": "mood description",
+    "source_text": "excerpt from chapter"
+  }}
+]
+
+Chapter content:
+{chapter_content}
+
+Available characters:
+{characters}

@@ -1,0 +1,715 @@
+================================================================================
+STORYBOARD SUMMARY
+================================================================================
+
+
+------------------------------------------------------------
+SCENE: ch1_s1
+------------------------------------------------------------
+
+[ch1_s1_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Establishing the peaceful, artistic atmosphere of the studio
+Description: Wide establishing shot of Basil's ornate Victorian studio. Sunlight streams through large windows with silk curtains, casting dappled shadows. Rose scent fills the air from the garden. Lord Henry lounges on Persian cushions smoking, while Basil sits before an easel holding a magnificent portrait.
+
+[ch1_s1_p2] MEDIUM
+Characters: 
+Action: Revealing the magnificent portrait that is the centerpiece of the scene
+Description: Medium shot focusing on the stunning full-length portrait of an extraordinarily beautiful young man on the easel. The painting radiates an almost ethereal quality, with masterful brushwork capturing every detail of the subject's striking features and elegant pose.
+
+[ch1_s1_p3] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil admiring his masterpiece with evident satisfaction
+Description: Close-up of Basil's face as he gazes at his creation. His eyes hold a mixture of pride and deep contemplation, a slight smile playing at his lips. His expression reveals the profound connection he feels to this particular work of art.
+
+[ch1_s1_p4] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry offering praise and exhibition advice
+Description: Medium shot of Lord Henry reclining languidly on the Persian cushions, cigarette smoke curling around him. He gestures casually toward the portrait with an air of sophisticated appreciation, his pose embodying aristocratic ease and casual authority.
+
+Dialogue:
+  [speech] Lord Henry Wotton (neutral): "It is your best work, Basil, the best thing you have ever done. You must certainly send it next year to the Grosvenor."
+
+[ch1_s1_p5] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil suddenly becoming distressed and covering his eyes
+Description: Close-up of Basil suddenly startling, his eyes wide with alarm. His hand moves instinctively toward his face as if to block out a disturbing vision. The peaceful moment has been shattered by some internal realization or fear.
+
+[ch1_s1_p6] MEDIUM
+Characters: Basil Hallward
+Action: Basil covering his eyes as if trying to shut out disturbing thoughts
+Description: Medium shot showing Basil with both hands pressed firmly over his closed eyes, his body tense with inner turmoil. The contrast between his anguished posture and the serene beauty of the portrait behind him creates a striking visual tension.
+
+[ch1_s1_p7] MEDIUM
+Characters: Basil Hallward
+Action: Basil firmly refusing to exhibit the portrait
+Description: Medium shot of Basil having composed himself, now looking directly at Lord Henry with firm resolve. His head is tilted back in a characteristic gesture of defiance, his expression showing stubborn determination despite the lingering traces of his earlier distress.
+
+Dialogue:
+  [speech] Basil Hallward (worried): "I don't think I shall send it anywhere. No, I won't send it anywhere."
+
+[ch1_s1_p8] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Establishing the emotional distance and tension between the two friends
+Description: Wide shot pulling back to show both men in the studio with the portrait between them. The beautiful painting stands as a silent witness to the tension now filling the room, while garden shadows continue to dance across the silk curtains, oblivious to the human drama unfolding.
+
+------------------------------------------------------------
+SCENE: ch1_s2
+------------------------------------------------------------
+
+[ch1_s2_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry questions Basil's reluctance while lounging
+Description: Wide establishing shot of Basil's art studio. Lord Henry reclines elegantly on a divan, cigarette smoke curling around him in decorative whorls. Basil stands near his easel, looking uncomfortable. The portrait of Dorian dominates one side of the frame, while art supplies and canvases fill the cluttered studio space.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Not send it anywhere? My dear fellow, why? You do anything in the world to gain a reputation. As soon as you have one, you seem to want to throw it away."
+
+[ch1_s2_p2] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry makes his famous observation about reputation
+Description: Close-up of Lord Henry's face as he takes a drag from his opium-tainted cigarette. His eyebrows are raised in amazement, eyes gleaming with amusement through the blue smoke. His expression shows both curiosity and slight mockery as he delivers his philosophical observation about reputation.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "There is only one thing in the world worse than being talked about, and that is not being talked about."
+
+[ch1_s2_p3] MEDIUM
+Characters: Basil Hallward
+Action: Basil admits his reluctance with vulnerable confession
+Description: Medium shot of Basil looking away from Lord Henry, his face showing vulnerability and uncertainty. His hands fidget nervously as he stands beside his easel. The lighting emphasizes the conflict between his artistic confidence and personal insecurity about revealing too much of himself.
+
+Dialogue:
+  [speech] Basil (worried): "I know you will laugh at me, but I really can't exhibit it. I have put too much of myself into it."
+
+[ch1_s2_p4] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry laughs dismissively at Basil's confession
+Description: Wide shot showing Lord Henry stretching out fully on the divan, head thrown back in laughter. His body language is completely relaxed and dismissive. Basil remains standing in the background, looking small and defensive against the ornate studio setting.
+SFX: HA HA HA
+
+[ch1_s2_p5] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry begins his philosophical discourse on beauty
+Description: Close-up of Lord Henry's face, now animated with intellectual excitement. His eyes are bright and sharp as he begins his analysis. His cigarette rests between his fingers, forgotten as he becomes absorbed in his philosophical discourse about beauty and intellect.
+
+Dialogue:
+  [speech] Lord Henry (excited): "Upon my word, Basil, I didn't know you were so vain! Beauty, real beauty, ends where an intellectual expression begins."
+
+[ch1_s2_p6] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry describes the portrait's subject philosophically
+Description: Medium shot of Lord Henry gesturing dramatically toward the portrait while speaking. His body language is theatrical and confident. The portrait of Dorian is partially visible in the frame, creating a visual connection between his words and the subject he's describing.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Your mysterious young friend never thinks. He is some brainless beautiful creature who should be always here in winter when we have no flowers to look at."
+
+[ch1_s2_p7] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil shares his dark philosophy about distinction and fate
+Description: Close-up of Basil's face showing deep contemplation and melancholy. His expression is serious and thoughtful, eyes distant as he considers the weight of his words. The lighting creates shadows that emphasize the gravity of his philosophical reflection about fate and distinction.
+
+Dialogue:
+  [speech] Basil (sad): "There is a fatality about all physical and intellectual distinction. The ugly and the stupid have the best of it in this world."
+
+[ch1_s2_p8] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry discovers Dorian's name and Basil regrets the revelation
+Description: Medium shot showing Lord Henry suddenly alert and walking toward Basil with renewed interest. His casual demeanor has shifted to sharp curiosity. Basil looks caught off-guard, realizing he's revealed more than intended. The portrait looms between them in the background.
+
+Dialogue:
+  [speech] Lord Henry (excited): "Dorian Gray? Is that his name?"
+  [speech] Basil (worried): "I didn't intend to tell it to you."
+
+------------------------------------------------------------
+SCENE: ch1_s3
+------------------------------------------------------------
+
+[ch1_s3_p1] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil explains his philosophy on secrecy
+Description: Wide shot of Basil's art studio. Basil stands near his easel with paint-stained hands, looking thoughtful and slightly vulnerable. Lord Henry lounges in an ornate chair, observing with calculating eyes. Canvases and art supplies clutter the background, creating an intimate creative space.
+
+Dialogue:
+  [speech] Basil (worried): "When I like people immensely, I never tell their names to any one. It is like surrendering a part of them."
+
+[ch1_s3_p2] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil becomes animated discussing his love of secrecy
+Description: Close-up of Basil's face, eyes distant and dreamy. His expression shows passion for his ideals about mystery and romance. Soft lighting from the studio window illuminates his features, emphasizing his earnest, romantic nature.
+
+Dialogue:
+  [speech] Basil (excited): "I have grown to love secrecy. It seems to be the one thing that can make modern life mysterious or marvellous to us."
+
+[ch1_s3_p3] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry begins his cynical response about marriage
+Description: Medium shot of Lord Henry rising from his chair with fluid elegance. His expression shifts to one of amused superiority, a slight smirk playing on his lips. He adjusts his coat with practiced grace, preparing to deliver his cynical response.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "You seem to forget that I am married, and the one charm of marriage is that it makes a life of deception absolutely necessary for both parties."
+
+[ch1_s3_p4] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry takes pleasure in describing marital deception
+Description: Close-up of Lord Henry's face, his eyes gleaming with mischievous pleasure. His smile is both charming and cruel as he speaks about deception in marriage. The lighting creates dramatic shadows, emphasizing his manipulative nature.
+
+Dialogue:
+  [speech] Lord Henry (happy): "When we meet, we tell each other the most absurd stories with the most serious faces. My wife is very good at it—much better than I am."
+
+[ch1_s3_p5] MEDIUM
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil expresses disgust and moves toward the garden
+Description: Medium shot showing both men. Basil looks disturbed and uncomfortable, his face showing disapproval. He begins moving toward the garden door, clearly wanting to escape the uncomfortable conversation. Lord Henry remains relaxed, enjoying Basil's discomfort.
+
+Dialogue:
+  [speech] Basil (angry): "I hate the way you talk about your married life, Harry. Your cynicism is simply a pose."
+
+[ch1_s3_p6] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry laughs at his own wit
+Description: Close-up of Lord Henry throwing his head back in delighted laughter. His expression is genuinely amused, showing his enjoyment of philosophical sparring. His perfect teeth gleam as he delivers his final witty retort about poses and nature.
+
+Dialogue:
+  [shout] Lord Henry (excited): "Being natural is simply a pose, and the most irritating pose I know!"
+SFX: HA HA HA
+
+[ch1_s3_p7] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: The two men exit the studio into the garden
+Description: Wide shot of the garden doorway as both men step outside together. The transition from the dim studio to bright garden creates a visual contrast. Basil leads while Lord Henry follows, still chuckling. Lush greenery and flowering plants frame the doorway.
+
+[ch1_s3_p8] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: The men sit together in the tranquil garden setting
+Description: Establishing shot of the beautiful garden. Both men settle onto an ornate bamboo seat beneath a tall laurel bush. Dappled sunlight filters through leaves, creating patterns on the ground. White daisies dot the grass, creating a peaceful, idyllic scene that contrasts with their cynical conversation.
+
+------------------------------------------------------------
+SCENE: ch1_s4
+------------------------------------------------------------
+
+[ch1_s4_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry checks his pocket watch while addressing Basil
+Description: Wide shot of an elegant Victorian garden with lush greenery, blooming trees, and scattered flower beds. Lord Henry and Basil stand among the foliage, dappled sunlight filtering through leaves above them. The atmosphere is serene yet charged with unspoken tension.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "I am afraid I must be going, Basil, and before I go, I insist on your answering a question I put to you some time ago."
+
+[ch1_s4_p2] MEDIUM
+Characters: Basil Hallward
+Action: Basil avoids eye contact, looking at the ground
+Description: Medium shot of Basil looking uncomfortable, his eyes cast downward toward the garden path. His posture is tense, hands clasped behind his back. Flowers and foliage frame the composition, emphasizing his desire to avoid the conversation.
+
+Dialogue:
+  [speech] Basil (worried): "What is that?"
+
+[ch1_s4_p3] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry fixes Basil with an intense, knowing stare
+Description: Close-up of Lord Henry's face, showing his knowing smile and piercing gaze. His expression is confident and slightly predatory, understanding that he's pressing on a sensitive topic. Shadows from garden leaves play across his features.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Well, I will tell you what it is. I want you to explain to me why you won't exhibit Dorian Gray's picture. I want the real reason."
+
+[ch1_s4_p4] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Basil looks directly at Lord Henry, beginning his confession
+Description: Medium shot of both men facing each other directly for the first time in the conversation. Basil has finally looked up, meeting Lord Henry's gaze with determination mixed with vulnerability. The garden setting creates an intimate, confessional atmosphere around them.
+
+Dialogue:
+  [speech] Basil (worried): "Harry, every portrait that is painted with feeling is a portrait of the artist, not of the sitter."
+
+[ch1_s4_p5] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil makes his emotional confession about the portrait
+Description: Close-up of Basil's face showing deep emotion and vulnerability as he reveals his fear. His eyes are intense, almost pleading, with a mix of shame and courage in his expression. Soft garden light illuminates his features.
+
+Dialogue:
+  [speech] Basil (scared): "The reason I will not exhibit this picture is that I am afraid that I have shown in it the secret of my own soul."
+
+[ch1_s4_p6] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry laughs at Basil's serious confession
+Description: Medium shot of Lord Henry reacting with surprised laughter, one hand raised in amusement. His body language is relaxed and almost dismissive of Basil's serious revelation. The contrast between their emotional states is clearly visible.
+
+Dialogue:
+  [speech] Lord Henry (happy): "And what is that?"
+
+[ch1_s4_p7] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry plucks a daisy and examines it thoughtfully
+Description: Close-up of Lord Henry's hands as he bends down and plucks a pink-petalled daisy from the grass. The delicate flower contrasts with the weight of the conversation. His manicured fingers handle the bloom with casual elegance.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "I am quite sure I shall understand it, and as for believing things, I can believe anything, provided that it is quite incredible."
+
+[ch1_s4_p8] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Both men stand in charged silence as nature moves around them
+Description: Wide shot of the garden scene with wind stirring the blossoms. Heavy lilac blooms sway in the air, petals drift down, and a dragonfly floats past. Both men stand in anticipatory silence, the natural movement contrasting with their stillness as tension builds.
+SFX: RUSTLE, CHIRP
+
+------------------------------------------------------------
+SCENE: ch1_s5
+------------------------------------------------------------
+
+[ch1_s5_p1] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil begins his story
+Description: Wide shot of Basil's garden showing both men seated among lush greenery. Basil leans forward earnestly while Lord Henry reclines in his chair, cigarette smoke curling upward. Dappled sunlight filters through overhead foliage, creating an intimate atmosphere for confession.
+
+Dialogue:
+  [speech] Basil (neutral): "The story is simply this... Two months ago I went to a crush at Lady Brandon's."
+
+[ch1_s5_p2] MEDIUM
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil explains his presence at the party
+Description: Medium shot of Basil gesturing with his hands as he describes the party scene. His expression shows mild disdain as he recalls the social obligations. Lord Henry remains partially visible in the frame, listening with amused interest.
+
+Dialogue:
+  [speech] Basil (neutral): "You know we poor artists have to show ourselves in society from time to time, just to remind the public that we are not savages."
+
+[ch1_s5_p3] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil recalls the moment of first seeing Dorian
+Description: Close-up of Basil's face as his expression transforms from casual recollection to intense, almost haunted remembrance. His eyes widen slightly and his features tense as he relives the moment of first seeing Dorian.
+
+Dialogue:
+  [speech] Basil (worried): "I suddenly became conscious that someone was looking at me. I turned half-way round and saw Dorian Gray for the first time."
+
+[ch1_s5_p4] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil describes the terror he felt
+Description: Extreme close-up of Basil's eyes, showing a mixture of fear and fascination. His pupils are slightly dilated, capturing the overwhelming sensation he describes. The background is softly blurred, focusing entirely on his emotional state.
+
+Dialogue:
+  [speech] Basil (scared): "When our eyes met, I felt that I was growing pale. A curious sensation of terror came over me."
+
+[ch1_s5_p5] MEDIUM
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil reveals the depth of Dorian's impact on him
+Description: Medium shot showing both men again. Basil looks down at his hands, overwhelmed by the memory, while Lord Henry leans forward with keen interest. The garden setting emphasizes the contrast between natural beauty and Basil's inner turmoil.
+
+Dialogue:
+  [speech] Basil (worried): "I knew that I had come face to face with someone whose mere personality was so fascinating that it would absorb my whole nature, my whole soul, my very art itself."
+
+------------------------------------------------------------
+SCENE: ch1_s6
+------------------------------------------------------------
+
+[ch1_s6_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry philosophizes while pulling apart a daisy
+Description: Wide shot of the garden setting with Basil and Lord Henry seated among blooming flowers. Basil gestures expressively while recounting his story, his face showing a mix of nostalgia and embarrassment. Lord Henry lounges casually, absently pulling apart a daisy with his long fingers.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Conscience and cowardice are really the same things, Basil. Conscience is the trade-name of the firm. That is all."
+
+[ch1_s6_p2] MEDIUM
+Characters: Basil Hallward
+Action: Basil defends his beliefs and begins recounting his escape attempt
+Description: Medium shot of Basil leaning forward with conviction, his hand raised defensively. His expression shows disagreement and determination as he prepares to continue his story. Sunlight filters through the garden foliage behind him.
+
+Dialogue:
+  [speech] Basil (worried): "I don't believe that, Harry, and I don't believe you do either. However, whatever was my motive... I certainly struggled to the door."
+
+[ch1_s6_p3] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil recalls Lady Brandon's interruption with visible discomfort
+Description: Close-up of Basil's face showing embarrassment and frustration as he recalls the encounter. His eyes are slightly closed and he winces at the memory. The background is softly blurred garden greenery.
+
+Dialogue:
+  [speech] Basil (worried): "There, of course, I stumbled against Lady Brandon. 'You are not going to run away so soon, Mr. Hallward?' she screamed out."
+
+[ch1_s6_p4] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry makes a sardonic comment about Lady Brandon
+Description: Medium shot of Lord Henry with an amused smirk, continuing to methodically destroy the daisy. His posture is relaxed and slightly mocking as he makes his witty observation about Lady Brandon.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Yes; she is a peacock in everything but beauty."
+
+[ch1_s6_p5] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Basil describes Lady Brandon's overwhelming social parade
+Description: Wide shot showing both men as Basil gestures animatedly, describing Lady Brandon's overwhelming social introductions. His expression shows exasperation mixed with amusement at the memory. Lord Henry listens with detached interest.
+
+Dialogue:
+  [speech] Basil (worried): "I could not get rid of her. She brought me up to royalties, and people with stars and garters... She spoke of me as her dearest friend."
+
+[ch1_s6_p6] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil recalls the fateful meeting with Dorian with growing excitement
+Description: Close-up of Basil's face showing a shift from frustration to wonder and destiny. His eyes grow distant and dreamy as he recalls the pivotal moment of meeting Dorian. His expression softens with remembrance.
+
+Dialogue:
+  [speech] Basil (excited): "Suddenly I found myself face to face with the young man whose personality had so strangely stirred me... It was simply inevitable."
+
+[ch1_s6_p7] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry shows curiosity about Lady Brandon's introduction
+Description: Medium shot of Lord Henry leaning forward with curious interest, the destroyed daisy forgotten in his lap. His expression shows genuine intrigue as he inquires about Lady Brandon's introduction style.
+
+Dialogue:
+  [speech] Lord Henry (excited): "And how did Lady Brandon describe this wonderful young man? I know she goes in for giving a rapid précis of all her guests."
+
+[ch1_s6_p8] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil smiles warmly while recounting the moment of shared laughter with Dorian
+Description: Close-up of Basil's face breaking into a genuine, warm smile as he recalls the moment of shared laughter. His expression transforms from nostalgic storytelling to pure joy at the memory of instant friendship.
+
+Dialogue:
+  [speech] Basil (happy): "Oh, something like, 'Charming boy—poor dear mother and I absolutely inseparable... or is it the violin, dear Mr. Gray?' Neither of us could help laughing, and we became friends at once."
+
+------------------------------------------------------------
+SCENE: ch1_s7
+------------------------------------------------------------
+
+[ch1_s7_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry plucking daisies while philosophizing
+Description: Wide shot of the garden showing Lord Henry casually plucking daisies while seated, with Basil standing nearby among flowering bushes. Dappled sunlight filters through leaves, creating a peaceful Victorian garden atmosphere with ornamental plants and a distant house visible.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Laughter is not at all a bad beginning for a friendship, and it is far the best ending for one."
+
+[ch1_s7_p2] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil shaking his head in disagreement
+Description: Close-up of Basil's face showing disapproval and concern, his brow furrowed as he shakes his head. His expression conveys genuine worry about his friend's cynical worldview, with soft lighting highlighting his earnest features.
+
+Dialogue:
+  [speech] Basil (worried): "You don't understand what friendship is, Harry—or what enmity is, for that matter. You like every one; that is to say, you are indifferent to every one."
+
+[ch1_s7_p3] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry tilting his hat back dramatically
+Description: Medium shot of Lord Henry dramatically tilting his hat back and looking skyward with theatrical indignation. His pose is elegant yet affected, one hand gesturing while the other holds a daisy. Summer clouds drift across a turquoise sky above.
+
+Dialogue:
+  [shout] Lord Henry (shocked): "How horribly unjust of you!"
+
+[ch1_s7_p4] BIRD-EYE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry explaining his philosophy of choosing people
+Description: Bird's-eye view showing both men in the garden from above, with Lord Henry gesticulating expansively while Basil stands with arms crossed. The garden's geometric flower beds and pathways create interesting visual patterns around the characters.
+
+Dialogue:
+  [speech] Lord Henry (excited): "I choose my friends for their good looks, my acquaintances for their good characters, and my enemies for their good intellects."
+
+[ch1_s7_p5] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil processing Harry's hurtful philosophy
+Description: Close-up of Basil's face showing a mixture of hurt and resignation. His eyes reflect disappointment as he processes Harry's casual categorization of their relationship, with shadows from garden foliage playing across his features.
+
+Dialogue:
+  [speech] Basil (sad): "But according to your category I must be merely an acquaintance."
+
+[ch1_s7_p6] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry making callous remarks about his brothers
+Description: Medium shot of Lord Henry waving dismissively with an amused expression, while Basil's profile shows visible shock at Harry's callous comment about his brothers. The contrast in their reactions emphasizes their different moral sensibilities.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Oh, brothers! I don't care for brothers. My elder brother won't die, and my younger brothers seem never to do anything else."
+  [shout] Basil (shocked): "Harry!"
+
+[ch1_s7_p7] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry stroking his beard and tapping his cane
+Description: Close-up of Lord Henry's hands as he strokes his pointed brown beard and taps his patent-leather boot with an ornate ebony cane. The elegant details of his accessories reflect his dandyish nature and affected mannerisms.
+SFX: TAP TAP
+
+[ch1_s7_p8] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry steering the conversation toward Dorian Gray
+Description: Medium shot showing both men in profile facing each other, with Lord Henry leaning forward slightly with renewed interest while Basil appears resigned to the conversation's shift. The garden's beauty contrasts with the philosophical tension between them.
+
+Dialogue:
+  [speech] Lord Henry (excited): "I like persons better than principles, and I like persons with no principles better than anything else in the world. Tell me more about Mr. Dorian Gray."
+
+------------------------------------------------------------
+SCENE: ch1_s8
+------------------------------------------------------------
+
+[ch1_s8_p1] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil confesses his dependence on Dorian
+Description: Wide establishing shot of Basil's lush garden. Both men sit in ornate chairs among flowering bushes and climbing ivy. Dappled sunlight filters through overhead branches. Basil leans forward earnestly while Lord Henry reclines casually with his characteristic languid pose.
+
+Dialogue:
+  [speech] Basil (worried): "Every day. I couldn't be happy if I didn't see him every day. He is absolutely necessary to me."
+
+[ch1_s8_p2] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry reacts with surprise and intrigue
+Description: Close-up of Lord Henry's face showing raised eyebrows and a slight smirk. His eyes gleam with interest and amusement at Basil's confession. A cigarette dangles from his fingers, smoke curling upward in the garden air.
+
+Dialogue:
+  [speech] Lord Henry (shocked): "How extraordinary! I thought you would never care for anything but your art."
+
+[ch1_s8_p3] MEDIUM
+Characters: Basil Hallward
+Action: Basil begins his passionate explanation about art and eras
+Description: Medium shot of Basil, his face grave and intense. His hands gesture expressively as he speaks. Behind him, his easel and painting supplies are barely visible through the garden foliage, symbolizing his artistic life.
+
+Dialogue:
+  [speech] Basil (neutral): "He is all my art to me now. I sometimes think there are only two eras of importance in the world's history..."
+
+[ch1_s8_p4] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil describes Dorian's influence on his artistic vision
+Description: Close-up of Basil's eyes, intense and fervent, as he speaks about Dorian's transformative effect. His pupils are dilated with passion, and fine lines of concentration crease his brow. The background is soft-focused garden greenery.
+
+Dialogue:
+  [speech] Basil (excited): "His personality has suggested to me an entirely new manner in art, an entirely new mode of style."
+
+[ch1_s8_p5] MEDIUM
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil stands and gestures passionately about his transformation
+Description: Medium shot showing both men. Basil has risen from his chair, gesturing animatedly with both hands spread wide. Lord Henry remains seated, watching with fascination and slight concern. Garden shadows have shifted, suggesting time passage.
+
+Dialogue:
+  [speech] Basil (excited): "I see things differently, I think of them differently. I can now recreate life in a way that was hidden from me before."
+
+[ch1_s8_p6] WORM-EYE
+Characters: Basil Hallward
+Action: Basil paces while speaking about artistic philosophy
+Description: Low-angle shot looking up at Basil as he paces, his figure partially silhouetted against the sky through the garden canopy. His shadow falls dramatically across the ground, emphasizing his emotional intensity and the weight of his revelation.
+
+Dialogue:
+  [speech] Basil (excited): "The harmony of soul and body—how much that is! We in our madness have separated the two..."
+
+[ch1_s8_p7] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil grips his chair in emotional intensity
+Description: Close-up of Basil's hands as he grips the back of his chair, knuckles white with emotion. His painter's hands show traces of pigment under the nails, connecting to his artistic identity and passion.
+
+Dialogue:
+  [shout] Basil (excited): "Harry! if you only knew what Dorian Gray is to me!"
+
+[ch1_s8_p8] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil concludes his passionate explanation about Dorian's influence
+Description: Wide shot of the garden scene. Basil has returned to his seat but leans forward earnestly. Lord Henry sits back, processing everything he's heard. The afternoon light has grown golden, casting long shadows and giving the scene a dreamlike quality that mirrors Basil's artistic revelation.
+
+Dialogue:
+  [speech] Basil (happy): "Some subtle influence passed from him to me, and for the first time in my life I saw the wonder I had always looked for."
+
+------------------------------------------------------------
+SCENE: ch1_s9
+------------------------------------------------------------
+
+[ch1_s9_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry demands to see Dorian while Basil protects the portrait
+Description: Wide shot of Basil's sunlit garden. Lord Henry sits comfortably in a wicker chair, leaning forward with eager interest. Basil stands near his easel, hand protectively placed on the covered portrait, his posture tense and defensive. Flowering bushes and artistic sculptures frame the scene.
+
+Dialogue:
+  [speech] Lord Henry (excited): "Basil, this is extraordinary! I must see Dorian Gray."
+
+[ch1_s9_p2] MEDIUM
+Characters: Basil Hallward
+Action: Basil gets up and begins pacing the garden in distress
+Description: Medium shot showing Basil abruptly rising from his seat, his face troubled and conflicted. His hands are clenched as he turns away from Lord Henry. The garden path stretches before him, lined with rose bushes and ornamental plants.
+
+[ch1_s9_p3] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil explains his artistic connection to Dorian with passionate intensity
+Description: Close-up of Basil's face as he returns, his expression intense and passionate. His eyes burn with artistic fervor while his brow furrows with the weight of unspoken emotions. Soft garden light filters through leaves, creating dappled shadows on his features.
+
+Dialogue:
+  [speech] Basil (worried): "Harry, Dorian Gray is to me simply a motive in art. I see everything in him. He is a suggestion of a new manner."
+
+[ch1_s9_p4] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry poses a challenging question about the portrait
+Description: Medium shot of both men. Lord Henry leans back with a knowing smirk, one eyebrow raised skeptically. Basil stands with his back partially turned, arms crossed defensively. The covered portrait looms between them like a silent witness.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Then why won't you exhibit his portrait?"
+
+[ch1_s9_p5] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil emotionally confesses his fear of exposing his feelings
+Description: Close-up of Basil's hands clutching his chest, his knuckles white with emotion. His face shows anguish and vulnerability as he reveals his deepest fears. The background blurs, focusing entirely on his emotional confession and protective gesture.
+
+Dialogue:
+  [speech] Basil (worried): "I will not bare my soul to their shallow prying eyes. There is too much of myself in the thing, Harry—too much of myself!"
+
+[ch1_s9_p6] WIDE
+Characters: Basil Hallward, Lord Henry Wotton
+Action: Basil makes his final declaration to keep the portrait hidden
+Description: Wide shot showing Basil with his fist raised defiantly toward the sky, his whole body expressing passionate rejection. Lord Henry watches with amused detachment from his chair. The covered portrait stands prominently in the foreground, symbolizing the secret that will remain hidden.
+
+Dialogue:
+  [shout] Basil (angry): "I hate them for it! For that reason the world shall never see my portrait of Dorian Gray."
+
+------------------------------------------------------------
+SCENE: ch1_s10
+------------------------------------------------------------
+
+[ch1_s10_p1] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry poses a probing question about Dorian
+Description: Wide shot of Basil's garden showing both men seated among lush greenery. Lord Henry reclines casually in a wicker chair while Basil sits more upright, tension visible in his posture. Dappled sunlight filters through leaves, creating a contemplative atmosphere.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Tell me, is Dorian Gray very fond of you?"
+
+[ch1_s10_p2] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil contemplates the complex nature of his relationship with Dorian
+Description: Close-up of Basil's face showing him deep in contemplation, eyes downcast with a troubled expression. His hand rests pensively against his chin as he considers the difficult question about his relationship with Dorian.
+
+[ch1_s10_p3] MEDIUM
+Characters: Basil Hallward
+Action: Basil confesses his pain about Dorian's casual treatment of his devotion
+Description: Medium shot of Basil with a pained expression, gesturing slightly as he speaks. His eyes show vulnerability and hurt as he opens up about Dorian's treatment of him, surrounded by the peaceful garden setting.
+
+Dialogue:
+  [speech] Basil (sad): "He likes me... but sometimes he treats my soul as if it were merely a flower for his coat, decoration for his vanity."
+
+[ch1_s10_p4] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry begins his philosophical response about the nature of relationships
+Description: Close-up of Lord Henry's face showing his characteristic cynical smile and knowing expression. His eyes gleam with philosophical amusement as he prepares to deliver one of his cutting observations about human nature.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Days in summer, Basil, are apt to linger. Perhaps you will tire sooner than he will."
+
+[ch1_s10_p5] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry delivers his cynical prediction about the end of their friendship
+Description: Medium shot showing both men from a side angle. Lord Henry leans forward slightly, gesturing as he speaks, while Basil listens with growing discomfort. The garden's beauty contrasts with the harsh philosophy being discussed.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "Genius lasts longer than beauty. Some day you will look at your friend and find him a little out of drawing."
+
+[ch1_s10_p6] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil passionately defends his unwavering devotion to Dorian
+Description: Close-up of Basil's face showing distress and defiance. His brow is furrowed and his jaw set with determination as he rejects Lord Henry's cynical worldview, his eyes flashing with passionate conviction.
+
+Dialogue:
+  [speech] Basil (angry): "Harry, don't talk like that! As long as I live, Dorian's personality will dominate me. You change too often."
+
+[ch1_s10_p7] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry lights his cigarette while delivering his final philosophical statement
+Description: Medium shot of Lord Henry's hands as he strikes a light on an elegant silver case. The flame briefly illuminates his fingers and the ornate case, emphasizing his aristocratic lifestyle and casual dismissal of deep emotions.
+
+Dialogue:
+  [speech] Lord Henry (neutral): "That is exactly why I can feel it. The faithless know love's tragedies."
+SFX: STRIKE
+
+[ch1_s10_p8] WIDE
+Characters: Lord Henry Wotton, Basil Hallward
+Action: The conversation ends with both men lost in their own thoughts
+Description: Wide shot showing Lord Henry smoking with self-satisfied smugness while Basil sits in brooding silence. The contrast between Lord Henry's casual confidence and Basil's troubled contemplation fills the peaceful garden with tension and melancholy.
+
+------------------------------------------------------------
+SCENE: ch1_s11
+------------------------------------------------------------
+
+[ch1_s11_p1] WIDE
+Characters: Lord Henry Wotton
+Action: Lord Henry relaxes in the garden, reflecting on his escape from social obligations
+Description: Wide establishing shot of Basil's garden showing Lord Henry lounging in a chair among ivy-covered walls and dappled sunlight. Sparrows flutter in the green foliage above while cloud shadows drift across the grass. The peaceful, luxurious setting contrasts with Henry's contemplative mood.
+SFX: chirp chirp
+
+[ch1_s11_p2] CLOSE-UP
+Characters: Lord Henry Wotton
+Action: Lord Henry suddenly remembers something important
+Description: Close-up of Lord Henry's face as he suddenly looks up with a spark of realization in his eyes. His expression shifts from peaceful contemplation to amused recognition, with a slight smile playing at his lips as the memory strikes him.
+
+Dialogue:
+  [speech] Lord Henry Wotton (excited): "My dear fellow, I have just remembered."
+
+[ch1_s11_p3] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Lord Henry reveals he remembers where he heard Dorian's name
+Description: Medium shot showing both men as Basil looks up from his painting with curiosity. Lord Henry has turned toward him with an animated expression, while Basil maintains his focused, artistic demeanor but shows interest in the conversation.
+
+Dialogue:
+  [speech] Basil Hallward (neutral): "Remembered what, Harry?"
+  [speech] Lord Henry Wotton (excited): "Where I heard the name of Dorian Gray."
+
+[ch1_s11_p4] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil shows growing concern about Lord Henry's revelation
+Description: Close-up of Basil's face showing a slight frown and growing concern. His expression has shifted from casual interest to wariness, sensing that this revelation might complicate his desire to keep Dorian away from Lord Henry's influence.
+
+Dialogue:
+  [speech] Basil Hallward (worried): "Where was it?"
+
+[ch1_s11_p5] MEDIUM
+Characters: Lord Henry Wotton
+Action: Lord Henry explains hearing about Dorian from his aunt
+Description: Medium shot of Lord Henry gesturing dismissively with one hand while speaking animatedly. His posture is relaxed and confident as he recounts his aunt's description, clearly amused by his own story and oblivious to Basil's growing discomfort.
+
+Dialogue:
+  [speech] Lord Henry Wotton (happy): "Don't look so angry, Basil. It was at my aunt, Lady Agatha's. She told me about a wonderful young man helping her in the East End named Dorian Gray."
+
+[ch1_s11_p6] MEDIUM
+Characters: Lord Henry Wotton, Basil Hallward
+Action: Basil reveals his relief that Lord Henry didn't know about Dorian
+Description: Two-shot showing both men in profile, with tension building between them. Basil appears increasingly protective and defensive while Lord Henry remains casually amused. The composition emphasizes the growing divide in their perspectives about Dorian.
+
+Dialogue:
+  [speech] Lord Henry Wotton (neutral): "I wish I had known it was your friend."
+  [speech] Basil Hallward (worried): "I am very glad you didn't, Harry."
+
+[ch1_s11_p7] CLOSE-UP
+Characters: Basil Hallward
+Action: Basil firmly refuses to let Lord Henry meet Dorian
+Description: Close-up of Basil's resolute face as he firmly states his position. His expression shows determination mixed with protective concern, jaw set slightly as he makes his declaration about not wanting Lord Henry to meet Dorian.
+
+Dialogue:
+  [speech] Lord Henry Wotton (shocked): "You don't want me to meet him?"
+  [speech] Basil Hallward (worried): "No."
+
+[ch1_s11_p8] WIDE
+Characters: Lord Henry Wotton, Basil Hallward, Butler
+Action: The butler announces Dorian's unexpected arrival
+Description: Wide shot showing the butler entering the garden from the house in the background while both men turn toward him with surprise. The formal, well-dressed butler creates a stark interruption to their private conversation, with dramatic timing.
+
+Dialogue:
+  [speech] Butler (neutral): "Mr. Dorian Gray is in the studio, sir."
+
+------------------------------------------------------------
+SCENE: ch1_s12
+------------------------------------------------------------
+
+[ch1_s12_p1] WIDE
+Characters: Lord Henry, Basil, Parker
+Action: Basil gives instructions to his servant while Lord Henry demands an introduction
+Description: Wide establishing shot of a sunlit garden with Victorian house in background. Basil stands facing his uniformed servant Parker, who squints in the bright sunlight. Lord Henry observes from nearby, hands casually in pockets. Dappled shadows from overhead foliage create contrast across the scene.
+
+Dialogue:
+  [shout] Lord Henry (excited): "You must introduce me now!"
+  [speech] Basil (neutral): "Ask Mr. Gray to wait, Parker: I shall be in in a few moments."
+
+[ch1_s12_p2] CLOSE-UP
+Characters: Basil
+Action: Basil makes an emotional plea to protect Dorian
+Description: Close-up of Basil's face showing deep concern and vulnerability. His eyes are intense, almost pleading, with furrowed brow and tight jaw. Soft lighting emphasizes the worry lines around his eyes as he looks directly at Lord Henry off-panel.
+
+Dialogue:
+  [speech] Basil (worried): "Dorian Gray is my dearest friend. He has a simple and beautiful nature. Don't spoil him. Don't try to influence him."
+
+[ch1_s12_p3] MEDIUM
+Characters: Basil, Lord Henry
+Action: Basil reveals the depth of his dependence on Dorian
+Description: Medium shot showing both men facing each other. Basil's posture is tense and defensive, hands clenched at his sides. His expression shows desperation as he continues his plea. The garden setting frames them with flowering bushes and ornate garden furniture.
+
+Dialogue:
+  [speech] Basil (worried): "Don't take away from me the one person who gives to my art whatever charm it possesses: my life as an artist depends on him. Mind, Harry, I trust you."
+
+[ch1_s12_p4] MEDIUM
+Characters: Lord Henry, Basil
+Action: Lord Henry dismisses Basil's concerns and leads him toward the house
+Description: Medium shot from behind as Lord Henry's arm wraps around Basil's shoulders, almost forcibly guiding him toward the house entrance. Lord Henry's confident stride contrasts with Basil's reluctant posture. The ornate doorway looms ahead, symbolizing the threshold they're about to cross.
+
+Dialogue:
+  [speech] Lord Henry (happy): "What nonsense you talk!"
